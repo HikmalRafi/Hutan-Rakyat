@@ -1,0 +1,1 @@
+Passwd mariadb : HutanRakyat2026! 
